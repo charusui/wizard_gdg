@@ -1,0 +1,23 @@
+name: wizardapp
+description: "A Flutter application featuring a real-time Gemini Live voice AI bridging server."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_sound: ^9.30.0
+  permission_handler: ^12.0.1
+  record: ^6.2.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
